@@ -1,0 +1,10 @@
+.interests { text-align: center; }
+.interests .section-head { text-align: center; }
+.interests .section-sub { margin-inline: auto; }
+.tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin-top: 2rem; }
+.tag {
+  padding: 0.6rem 1.2rem; border-radius: 999px; cursor: default;
+  border: 1px solid var(--line); background: var(--surface); font-weight: 600;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.tag:hover { background: var(--neon); color: var(--on-accent); border-color: var(--neon); }

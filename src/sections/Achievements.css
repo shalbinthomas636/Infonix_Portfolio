@@ -1,0 +1,8 @@
+.ach { padding: 1.6rem; position: relative; overflow: hidden; height: 100%; }
+.trophy {
+  position: absolute; right: -10px; bottom: -14px;
+  width: 90px; height: 90px; color: var(--neon); opacity: 0.07;
+}
+.yr { font-family: ui-monospace, monospace; color: var(--neon); font-size: 0.85rem; }
+.ach h3 { font-size: 1.05rem; margin: 0.4rem 0; }
+.ach p { color: var(--muted); font-size: 0.92rem; }

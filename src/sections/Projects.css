@@ -1,0 +1,23 @@
+.project-link { display: block; height: 100%; color: inherit; }
+.project { height: 100%; }
+.thumb {
+  position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+  background: linear-gradient(135deg, var(--surface-2), var(--bg));
+}
+.thumb img {
+  position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover;
+}
+.ph {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font: 800 2.4rem ui-monospace, monospace; color: var(--neon); opacity: 0.45;
+}
+.overlay {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  background: var(--overlay); color: var(--neon); font-weight: 700;
+  opacity: 0; transition: opacity 0.35s;
+}
+.project:hover .overlay { opacity: 1; }
+.body { padding: 1.2rem 1.4rem 1.5rem; }
+.body h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+.body p { color: var(--muted); font-size: 0.9rem; }

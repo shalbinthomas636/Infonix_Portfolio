@@ -1,0 +1,17 @@
+.contact-box {
+  text-align: center; padding: clamp(2rem, 5vw, 3.8rem); border-radius: 26px;
+  background: radial-gradient(ellipse at top right, rgba(var(--glow-rgb), 0.14), transparent 60%), var(--surface);
+  border: 1px solid var(--line);
+}
+.contact-box .eyebrow { margin-bottom: 0; }
+.contact-box h2 { font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 900; letter-spacing: -1px; margin: 0.6rem 0 1rem; }
+.contact-box h2 span { color: var(--neon); }
+.contact-box p { color: var(--muted); margin-bottom: 2rem; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.btn.big { padding: 1rem 2rem; }
+.social { display: flex; justify-content: center; gap: 1.6rem; margin-top: 2rem; }
+.social a {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  color: var(--muted); font-weight: 600; transition: color 0.3s, transform 0.3s;
+}
+.social a:hover { color: var(--neon); transform: translateY(-2px); }

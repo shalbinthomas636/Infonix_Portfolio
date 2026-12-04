@@ -1,0 +1,22 @@
+.skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+.skill-card { padding: 1.6rem; height: 100%; }
+.sk-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.1rem; }
+.sk-head h3 { font-size: 1.02rem; }
+.sk-icon {
+  flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 1.2rem;
+  background: rgba(var(--glow-rgb), 0.14); color: var(--neon);
+}
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.chip {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.4rem 0.75rem; border-radius: 999px; font-size: 0.86rem; font-weight: 600;
+  border: 1px solid var(--line); background: var(--surface-2);
+  transition: border-color 0.3s, color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+.chip svg { font-size: 1rem; color: var(--neon); }
+.chip:hover {
+  border-color: var(--neon); color: var(--neon); transform: translateY(-2px);
+  box-shadow: 0 6px 18px -8px rgba(var(--glow-rgb), 0.6);
+}
+@media (max-width: 700px) { .skills-grid { grid-template-columns: 1fr; } }
